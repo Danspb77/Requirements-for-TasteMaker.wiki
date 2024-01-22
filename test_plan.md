@@ -99,28 +99,25 @@
 
 
 ## Результаты тестирования
-NEW FUNCTIONALITY
--
-PERFORMANCE TESTING
-It is not included in the scope/
 
-UAT
-Тест кейсы (ссылка) с высоким и средним приоритетом успешно проходят
-Test cases with High and Medium priority are passed successfully
-
-INFRASTRUCTURE
-Google Chrome Version 119.0.6045.105 (Official Build) (64-bit)
-Ubuntu Ubuntu 22.04.3 LTS 64 bit
-
-ASSUMPTIONS + RISK
-
-ASSUMPTIONS 
-Access to the test environment will be available 90% of the time.
-The infrastructure will support the required browsers.
-
-RISK
-Sudden changes in product requirements
-Lack of access to third party services
+### Документы  до этапа тестирования
 
 
+* Документы тестовых примеров
+* План тестирования
+* Требования
+
+### Документы  в течении периода  тестирования
+
+* Сценарии тестирования
+* Тест кейсы
+* Чек листы
+* Тестовые данные
+* Матрица прослеживаемости тестов
+* Журналы ошибок и журналы выполнения.
+
+### Документы  после этапа тестирования
+* Результаты тестирования
+* Отчет о дефектах
+* Примечания к релизу
 
